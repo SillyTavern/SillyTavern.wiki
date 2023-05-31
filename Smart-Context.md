@@ -56,8 +56,11 @@ This is in CHARACTERS (not tokens).
 If set too small, the memory could be cut off midway.
 
 Example: 
-Say the data base contains an item like this: `Ross: I really like dogs with long fur and fluffy tails. I dislike dogs with short fur and short tails.`
-This 'memory' is 103 characters long, so you would need to set the slider to at least `103` in order to pull it entirely into the context. 
+
+`Ross: I really like dogs with long fur and fluffy tails. I dislike dogs with short fur and short tails.`
+
+This database 'memory' is 103 characters long, so you would need to set the slider to at least `103` in order to pull it entirely into the context. 
+
 If the slider is less than 103, the message would be cut off and injected like that. 
 
 ***
