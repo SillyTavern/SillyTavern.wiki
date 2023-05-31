@@ -2,8 +2,8 @@
 
 ***
 
-Feature explainers: 
+## Feature Tutorials: 
 
-* Smart Context (chromadb)
+* [Smart Context](https://github.com/SillyTavern/SillyTavern/wiki/Smart-Context) (chromadb)
 * Author's Note
 * Expression Images (classify)
