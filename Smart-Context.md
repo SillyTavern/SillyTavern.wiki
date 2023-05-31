@@ -1,8 +1,8 @@
-## What is it? 
+# What is it? 
 
 Smart Context is a SillyTavern extension that uses the [ChromaDB library](https://www.trychroma.com) to give your AI characters access to information that exists outside the normal chat history context limit.
 
-## How is that useful? 
+# How is that useful? 
 
 If you have a very long chat, the majority of the contents are outside the usual context window and thus unavailable to the AI when it comes to writing a response. 
 
