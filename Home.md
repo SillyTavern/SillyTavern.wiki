@@ -1,6 +1,14 @@
-# Welcome to the SillyTavern wiki!
+# Welcome to the SillyTavern Wiki!
 
 ***
+
+## Extensions
+
+SillyTavern has a wide array of UI extensions (plugins). They add additional functionality such as image generation, text-to-speech, etc.
+
+Some extensions require running SillyTavern Extras API. Learn more: [SillyTavern-extras](https://github.com/SillyTavern/SillyTavern-extras)
+
+The full list can be found [here](https://github.com/SillyTavern/SillyTavern/wiki/Extensions)
 
 ## Feature Tutorials
 
