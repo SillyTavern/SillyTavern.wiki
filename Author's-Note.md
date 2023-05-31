@@ -44,7 +44,7 @@ Frequency 4 = Author's Note will be inserted into every 4th user input prompt.
 ## Default Author's Note
 The box at the bottom of the panel contains the Default Author's Note which will be applied to each new chat.
 
-## Common Use Cases
+# Common Use Cases
 
 ### Remind AI of response formatting
 
