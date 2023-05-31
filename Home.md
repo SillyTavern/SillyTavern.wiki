@@ -6,4 +6,4 @@
 
 ### [Smart Context](https://github.com/SillyTavern/SillyTavern/wiki/Smart-Context) (chromadb)
 ### Author's Note
-### Expression Images (classify)
+### [Expression Images](https://github.com/SillyTavern/SillyTavern/wiki/Expression-Images) (classify) - aka 'Character Sprites'
