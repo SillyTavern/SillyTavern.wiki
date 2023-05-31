@@ -2,8 +2,8 @@
 
 ***
 
-## Feature Tutorials: 
+## Feature Tutorials
 
-* [Smart Context](https://github.com/SillyTavern/SillyTavern/wiki/Smart-Context) (chromadb)
-* Author's Note
-* Expression Images (classify)
+### [Smart Context](https://github.com/SillyTavern/SillyTavern/wiki/Smart-Context) (chromadb)
+### Author's Note
+### Expression Images (classify)
