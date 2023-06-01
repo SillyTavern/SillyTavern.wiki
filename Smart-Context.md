@@ -1,15 +1,17 @@
-# What is it? 
+# Smart Context
+
+## What is it? 
 
 Smart Context is a SillyTavern extension that uses the [ChromaDB library](https://www.trychroma.com) to give your AI characters access to information that exists outside the normal chat history context limit.
 
-# How is that useful? 
+## How is that useful? 
 
 If you have a very long chat, the majority of the contents are outside the usual context window and thus unavailable to the AI when it comes to writing a response. 
 
 Smart Context automatically takes the entire history of the chat file and puts it into a vector database. This database is then searched each time you input something new into the chat, and if messages with matching keywords are found, those chat messages are placed into the context so the AI can see them when writing its next reply.
 
 ***
-# Setup Instructions
+## Setup Instructions
 
 1. Update SillyTavern to at least main branch version 1.6.0.
 2. Install or Update [Extras](https://github.com/SillyTavern/SillyTavern-extras) to the latest version. 
@@ -18,9 +20,7 @@ Smart Context automatically takes the entire history of the chat file and puts i
 
 ***
 
-
-
-# Configuration
+## Configuration
 
 Once Smart Context is enabled, you should configure it in the SillyTavern UI. 
 Smart Context configuration can be done from within the Extensions menu ![STExtensionMenuIcon](https://github.com/SillyTavern/SillyTavern/assets/124905043/4545037e-dff8-4373-9513-cddb69780be1)
@@ -107,9 +107,9 @@ You can use the 'Purge DB' button to clear the database for the current chat.
 This can be helpful if you find inaccurate memories have been stored (such as chat message you have since deleted or edited).
 
 ***
-# FAQ
+## FAQ
 
-## What happens to the databases when I'm done chatting? Can I save them?
+### What happens to the databases when I'm done chatting? Can I save them?
 
 Smart Context databases are cleared and automatically rebuilt each time the Extras server is restarted. 
 
@@ -117,9 +117,9 @@ Smart Context databases are cleared and automatically rebuilt each time the Extr
 
 If you injected text files into the database for your chat, you will need to do so again. 
 
-Currently we have an Import/Export feature, which should allow you to save the chat's DB and use it again at a later date.
+Currently, we have an Import/Export feature, which should allow you to save the chat's DB and use it again at a later date.
 
-## Can I make one big database for all of my chats to reference? 
+### Can I make one big database for all of my chats to reference? 
 
 This would not be a good use of Smart Context's capabilities. 
 We recommend using World Info for this purpose. 
